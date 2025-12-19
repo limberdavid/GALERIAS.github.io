@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: radial-gradient(circle at top, #1c1f26, #0e1117);
+    color: #fff;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+.topbar {
+    height: 64px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(14px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.topbar h1 {
+    letter-spacing: 4px;
+    color: #00e5ff;
+}
+
+.topbar span {
+    opacity: 0.7;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 2rem 1rem;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.intro h2 {
+    margin-bottom: 0.4rem;
+}
+
+/* ===== UPLOAD ===== */
+.upload-area {
+    border: 2px dashed #00e5ff;
+    border-radius: 18px;
+    padding: 2rem;
+    text-align: center;
+    background: rgba(255,255,255,0.04);
+    transition: 0.3s;
+}
+
+.upload-area.drag {
+    background: rgba(0,229,255,0.15);
+    transform: scale(1.02);
+}
+
+.upload-content button {
+    margin-top: 0.8rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    border: none;
+    background: #00e5ff;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.upload-icon {
+    font-size: 3rem;
+}
+
+small {
+    display: block;
+    margin-top: 0.4rem;
+    opacity: 0.6;
+}
+
+/* ===== STATS ===== */
+.stats {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.05);
+    padding: 1rem;
+    border-radius: 12px;
+    margin: 1.5rem 0;
+}
+
+.stats button {
+    background: #ff5252;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+/* ===== GALLERY ===== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    background: #111;
+    border-radius: 14px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card span {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    padding: 0.4rem;
+    font-size: 0.75rem;
+}
+
+/* ===== MODAL ===== */
+.modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+}
+
+.modal.active {
+    display: block;
+}
+
+.modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+}
+
+.modal-box {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    margin: auto;
+    top: 5%;
+    background: #000;
+    padding: 1rem;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.modal-box img {
+    max-width: 100%;
+    max-height: 70vh;
+}
+
+.modal-close {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.modal-info {
+    margin-top: 0.6rem;
+    opacity: 0.7;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LIMBER | Gallery Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar">
+    <h1>LIMBER</h1>
+    <span>Gallery Pro</span>
+</header>
+
+<!-- ===== APP ===== -->
+<main class="container">
+
+    <section class="intro">
+        <h2>📸 Galería de Imágenes</h2>
+        <p>Sube, visualiza y administra tus imágenes fácilmente</p>
+    </section>
+
+    <!-- UPLOAD -->
+    <section class="upload-area" id="uploadArea">
+        <input type="file" id="fileInput" accept="image/*" multiple hidden>
+        <div class="upload-content">
+            <div class="upload-icon">☁️</div>
+            <p>Arrastra imágenes aquí</p>
+            <span>o</span>
+            <button id="browseBtn">Seleccionar archivos</button>
+            <small>JPG · PNG · GIF · WebP</small>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" id="stats">
+        <span>🖼 <strong id="totalImages">0</strong> imágenes</span>
+        <span>💾 <strong id="totalSize">0 KB</strong></span>
+        <button id="clearAllBtn">🗑 Limpiar todo</button>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery"></section>
+
+</main>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-box">
+        <button class="modal-close" id="modalClose">×</button>
+        <img id="modalImage">
+        <div class="modal-info" id="modalInfo"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
